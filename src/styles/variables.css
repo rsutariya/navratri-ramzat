@@ -1,0 +1,40 @@
+/* ============================================================================
+   NAVRATRI RAMZAT - DESIGN SYSTEM TOKENS & DYNAMIC THEMES
+   ============================================================================ */
+
+:root {
+  /* Dynamic Night & Style Accents */
+  --accent-primary: #f59e0b;
+  --accent-secondary: #b45309;
+  --glow-color: rgba(245, 158, 11, 0.45);
+  --theme-bg-gradient: radial-gradient(circle at 50% 30%, #171936 0%, #0a0b16 70%, #030408 100%);
+
+  /* Mode Defaults */
+  --bg-dark: #070811;
+  --bg-surface-glass: rgba(18, 20, 38, 0.65);
+  --bg-card-glass: rgba(25, 28, 52, 0.6);
+  --border-glass: rgba(255, 255, 255, 0.12);
+  --border-accent: rgba(245, 158, 11, 0.35);
+
+  /* Typography */
+  --font-display: 'Rozha One', 'Cinzel', serif;
+  --font-body: 'Outfit', sans-serif;
+  --font-gujarati: 'Shrikhand', 'Mukta Vaani', cursive;
+
+  /* Colors */
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --text-gold: #fbbf24;
+  --text-crimson: #f43f5e;
+
+  /* Shadows & Glows */
+  --shadow-glow: 0 0 35px var(--glow-color);
+  --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-smooth: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
